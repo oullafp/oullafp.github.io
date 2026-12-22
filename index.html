@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mehdi Sahraoui | Étudiant en électronique et systèmes embarqués</title>
+<meta name="description" content="Portfolio de Mehdi Sahraoui, étudiant en L3 Électronique et Génie Informatique à l'UPEC. Recherche un stage de 8 semaines dès avril 2027.">
+<meta property="og:title" content="Mehdi Sahraoui | Portfolio">
+<meta property="og:description" content="Étudiant en L3 Électronique et Génie Informatique à l'UPEC. Stage de 8 semaines dès avril 2027.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234f7cff'/%3E%3Ctext x='16' y='22' font-family='sans-serif' font-size='15' font-weight='700' text-anchor='middle' fill='white'%3EMS%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#07090d;--bg2:#0d1118;--ink:#eef2f7;--soft:#8f9aad;--line:#1b2230;--c1:#2ee6d6;--c2:#4f7cff;--c3:#ff4fa3;--c4:#ffc857;--iri:linear-gradient(110deg,var(--c1),var(--c2) 35%,var(--c3) 70%,var(--c4))}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Space Grotesk",system-ui,sans-serif;letter-spacing:-.025em;line-height:1.05;margin:0;font-weight:700}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(56px,8vw,120px);padding-left:max(5vw,16px);padding-right:max(5vw,16px);position:relative}
+
+/* nav */
+nav{position:fixed;inset:0 0 auto;z-index:20;transition:background .4s,border-color .4s;border-bottom:1px solid transparent}
+nav.solid{background:#07090dd9;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--line)}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 26px;padding:14px max(5vw,16px)}
+.logo{font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:18px;margin-right:auto;text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo i{width:26px;height:26px;border-radius:7px;background:var(--iri);background-size:200% 100%;animation:shift 6s linear infinite;box-shadow:0 0 18px #4f7cff66}
+nav a.l{text-decoration:none;font-size:15px;color:var(--soft);padding:8px 0;position:relative;transition:color .25s}
+nav a.l::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:2px;background:var(--iri);transform:scaleX(0);transform-origin:left;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+nav a.l:hover,nav a.l:focus-visible{color:var(--ink)}
+nav a.l:hover::after,nav a.l:focus-visible::after{transform:scaleX(1)}
+
+/* hero */
+.hero{min-height:min(100svh,940px);display:grid;align-items:center;padding-top:110px;overflow:hidden;isolation:isolate}
+#fx{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.hero::after{content:"";position:absolute;inset:auto 0 0;height:160px;background:linear-gradient(transparent,var(--bg));z-index:-1;pointer-events:none}
+.hero .wrap{width:100%}
+.htxt{max-width:640px}
+.tag{display:inline-flex;align-items:center;gap:10px;border:1px solid #ffffff22;background:#ffffff0a;backdrop-filter:blur(6px);border-radius:999px;padding:7px 16px;font-size:14.5px;color:#d6dce7}
+.tag i{width:8px;height:8px;border-radius:50%;background:var(--c1);box-shadow:0 0 0 0 #2ee6d6aa;animation:ping 2s infinite}
+.hero h1{font-size:clamp(46px,8.4vw,104px);margin:22px 0 14px;text-wrap:balance}
+.hero h1 .w{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.06em}
+.hero h1 .w span{display:inline-block}
+.role{font-family:"Space Grotesk",sans-serif;font-size:clamp(20px,2.4vw,28px);font-weight:500;color:#c9d1de;margin:0 0 20px;min-height:1.3em}
+.role b{font-weight:600;background:var(--iri);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shift 6s linear infinite}
+.role .cur{display:inline-block;width:2px;height:1em;background:var(--c1);vertical-align:-.12em;margin-left:3px;animation:blink 1s steps(1) infinite}
+.pitch{color:#aeb7c6;max-width:54ch;margin:0 0 32px;font-size:17px}
+.btns{display:flex;flex-wrap:wrap;gap:14px}
+.btn{position:relative;display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 26px;border-radius:12px;font-weight:600;text-decoration:none;font-size:16px;transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .3s}
+.btn.p{background:var(--iri);background-size:200% 100%;color:#07090d;animation:shift 6s linear infinite;box-shadow:0 10px 40px -10px #4f7cffaa}
+.btn.p:hover{box-shadow:0 14px 50px -8px #ff4fa3aa}
+.btn.s{border:1px solid #ffffff33;color:var(--ink);background:#ffffff08}
+.btn.s:hover{border-color:#ffffff66}
+.btn:focus-visible{outline:3px solid var(--c1);outline-offset:3px}
+.btn svg{width:18px;height:18px;transition:transform .3s}
+.btn:hover svg{transform:translateX(4px)}
+.scrollhint{position:absolute;left:50%;bottom:26px;translate:-50% 0;width:24px;height:38px;border:2px solid #ffffff33;border-radius:14px}
+.scrollhint::after{content:"";position:absolute;left:50%;top:7px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:var(--c1);animation:wheel 1.8s infinite}
+
+/* marquee */
+.marq{border-block:1px solid var(--line);background:var(--bg2);overflow:hidden;padding:18px 0}
+.marq .track{display:flex;gap:48px;width:max-content;animation:marq 38s linear infinite}
+.marq span{font-family:"Space Grotesk",sans-serif;font-size:clamp(18px,2vw,24px);font-weight:600;color:#c6cedb;white-space:nowrap;display:flex;align-items:center;gap:48px}
+.marq span::after{content:"";width:9px;height:9px;transform:rotate(45deg);background:var(--iri)}
+
+/* section heads */
+.kick{display:inline-block;font-size:14px;font-weight:600;color:var(--c1);margin-bottom:14px}
+h2{font-size:clamp(34px,5vw,58px);margin-bottom:16px;text-wrap:balance}
+.lead{color:var(--soft);max-width:60ch;margin:0 0 44px;font-size:17px}
+
+/* about */
+.about{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+.about p{margin:0 0 16px;color:#c3cbd8}
+.about p strong{color:var(--ink);font-weight:600}
+.facts{border:1px solid var(--line);border-radius:18px;background:linear-gradient(160deg,#111724,#0a0d13);padding:8px 26px;position:relative;overflow:hidden}
+.facts::before{content:"";position:absolute;inset:-1px;border-radius:18px;padding:1px;background:var(--iri);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:.5;pointer-events:none}
+.facts div{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:14px;padding:15px 0;border-bottom:1px solid var(--line)}
+.facts div:last-child{border:0}
+.facts dt{color:var(--soft);font-size:14.5px}
+.facts dd{margin:0;font-weight:500}
+.facts dl{margin:0}
+
+/* projects */
+.projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.card{position:relative;border-radius:22px;background:var(--bg2);border:1px solid var(--line);overflow:hidden;display:flex;flex-direction:column;transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .4s cubic-bezier(.2,.8,.2,1),border-color .3s;will-change:transform}
+.card:hover{border-color:#2a3446}
+.card::after{content:"";position:absolute;inset:0;background:radial-gradient(420px circle at var(--mx,50%) var(--my,0%),#ffffff12,transparent 45%);opacity:0;transition:opacity .3s;pointer-events:none}
+.card:hover::after{opacity:1}
+.art{height:230px;position:relative;overflow:hidden;background:radial-gradient(120% 120% at 20% 0%,#16213a,#07090d 70%)}
+.art svg{position:absolute;inset:0;width:100%;height:100%}
+.cbody{padding:28px 30px 32px;display:flex;flex-direction:column;gap:14px;flex:1}
+.kind{font-size:14px;font-weight:600;background:var(--iri);-webkit-background-clip:text;background-clip:text;color:transparent;width:max-content;max-width:100%}
+.card h3{font-size:clamp(24px,2.6vw,30px)}
+.card p{margin:0;color:#b9c2d0}
+.card ul{margin:0;padding-left:20px;color:#c9d1dd}
+.card li{margin:4px 0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:8px}
+.chips span{font-size:13.5px;border:1px solid #273042;background:#ffffff06;border-radius:999px;padding:5px 13px;color:#cfd6e1}
+
+/* timeline */
+.path{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));position:relative}
+.path::before,.path::after{content:"";position:absolute;top:8px;left:0;right:0;height:2px;background:var(--line)}
+.path::after{background:var(--iri);transform:scaleX(var(--p,0));transform-origin:left;transition:transform 1.6s cubic-bezier(.2,.8,.2,1)}
+.path li{padding:40px 22px 0 0;position:relative;z-index:1}
+.path li::before{content:"";position:absolute;top:0;left:0;width:18px;height:18px;border-radius:50%;background:var(--bg);border:2px solid #3a4558;transition:all .5s}
+.path.in li::before{border-color:var(--c1);box-shadow:0 0 0 5px #2ee6d622}
+.path li.goal::before{background:var(--c3);border-color:var(--c3)}
+.path.in li.goal::before{box-shadow:0 0 0 6px #ff4fa333,0 0 24px #ff4fa3}
+.path small{display:block;color:var(--c1);font-size:14px;font-weight:600;margin-bottom:6px}
+.path li.goal small{color:var(--c3)}
+.path h3{font-size:22px;margin-bottom:8px}
+.path p{margin:0;color:var(--soft);font-size:15.5px}
+
+/* jobs */
+.exp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.job{border:1px solid var(--line);border-radius:20px;padding:28px 30px;background:var(--bg2);position:relative;overflow:hidden}
+.job::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--iri);transform:scaleY(0);transform-origin:top;transition:transform .9s cubic-bezier(.2,.8,.2,1) .2s}
+.job.in::before{transform:scaleY(1)}
+.job h3{font-size:24px}
+.where{color:var(--soft);margin:6px 0 16px}
+.job ul{margin:0;padding-left:20px;color:#c9d1dd}
+.job li{margin:4px 0}
+
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.sk{border:1px solid var(--line);border-radius:20px;padding:26px 28px;background:var(--bg2)}
+.sk .ico{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;margin-bottom:18px;background:#ffffff08;border:1px solid #273042}
+.sk .ico svg{width:24px;height:24px}
+.sk h3{font-size:20px;margin-bottom:12px}
+.sk ul{margin:0;padding-left:20px;color:#c3cbd8}
+.sk li{margin:5px 0}
+
+/* contact */
+.cta{border-radius:28px;padding:clamp(36px,6vw,80px);position:relative;overflow:hidden;background:#0d1220;border:1px solid var(--line);isolation:isolate}
+.cta::before{content:"";position:absolute;width:140%;aspect-ratio:1;left:-20%;top:-60%;background:conic-gradient(from 0deg,var(--c1),var(--c2),var(--c3),var(--c4),var(--c1));filter:blur(90px);opacity:.28;animation:spin 18s linear infinite;z-index:-1}
+.cta h2{font-size:clamp(36px,6vw,72px);max-width:14ch}
+.cta p{color:#c3cbd8;max-width:52ch;margin:0 0 30px;font-size:17px}
+.cta .note{margin-top:26px;font-size:14.5px;color:var(--soft)}
+footer{padding:28px max(5vw,16px);color:var(--soft);font-size:14px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+
+/* reveal */
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1);transition-delay:var(--d,0s)}
+.js .rv.in{opacity:1;transform:none}
+.js .hero h1 .w span{transform:translateY(110%);transition:transform 1s cubic-bezier(.2,.8,.2,1);transition-delay:var(--d,0s)}
+.js .hero.go h1 .w span{transform:none}
+.js .hero .fade{opacity:0;transform:translateY(16px);transition:opacity .9s,transform .9s;transition-delay:var(--d,0s)}
+.js .hero.go .fade{opacity:1;transform:none}
+
+@keyframes shift{to{background-position:200% 0}}
+@keyframes ping{70%{box-shadow:0 0 0 10px #2ee6d600}100%{box-shadow:0 0 0 0 #2ee6d600}}
+@keyframes blink{50%{opacity:0}}
+@keyframes wheel{0%{opacity:0;transform:translateY(0)}30%{opacity:1}100%{opacity:0;transform:translateY(12px)}}
+@keyframes marq{to{transform:translateX(-50%)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes pin{to{opacity:1}}
+
+@media(max-width:900px){.skills{grid-template-columns:minmax(0,1fr)}.path{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:36px}.path::before,.path::after{display:none}}
+@media(max-width:760px){.about,.projects,.exp{grid-template-columns:minmax(0,1fr)}nav a.l{font-size:14px}}
+@media(max-width:899px){.hero{align-items:start;padding-top:120px;min-height:auto;padding-bottom:90px}.htxt{display:flex;flex-direction:column}.hero .diespace{display:block}.scrollhint{display:none}}
+@media(max-width:480px){.path{grid-template-columns:minmax(0,1fr)}.facts div{grid-template-columns:minmax(0,1fr);gap:2px}nav .l.o{display:none}}
+.diespace{display:none;height:260px;order:3}
+@media(max-width:899px){.htxt .tag{order:1}.htxt h1{order:2}.htxt .role{order:4}.htxt .pitch{order:5}.htxt .btns{order:6}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .rv,.js .hero .fade{opacity:1;transform:none}.js .hero h1 .w span{transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add('js')</script>
+
+<nav id="nav" aria-label="Navigation principale">
+  <div class="wrap">
+    <a class="logo" href="#top"><i></i>Mehdi Sahraoui</a>
+    <a class="l o" href="#profil">Profil</a>
+    <a class="l" href="#projets">Projets</a>
+    <a class="l o" href="#parcours">Parcours</a>
+    <a class="l o" href="#experiences">Expériences</a>
+    <a class="l" href="#contact">Contact</a>
+  </div>
+</nav>
+
+<header class="hero band" id="top">
+  <canvas id="fx" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div class="htxt">
+      <span class="tag fade" style="--d:.1s"><i></i>Stage de 8 semaines dès avril 2027</span>
+      <h1><span class="w"><span style="--d:.2s">Mehdi</span></span> <span class="w"><span style="--d:.32s">Sahraoui</span></span></h1>
+      <div class="diespace" aria-hidden="true"></div>
+      <p class="role fade" style="--d:.55s">Étudiant en <b id="rot">électronique</b><span class="cur"></span></p>
+      <p class="pitch fade" style="--d:.7s">Licence 3 Sciences pour l'Ingénieur, parcours Électronique et Génie Informatique à l'UPEC. Je programme des microcontrôleurs en C, je décris des circuits numériques en VHDL sur FPGA et j'automatise des tâches avec l'IA. Je cherche un stage de 8 semaines en électronique ou systèmes embarqués à partir d'avril 2027.</p>
+      <div class="btns fade" style="--d:.85s">
+        <a class="btn p" href="#contact">Me contacter <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn s" href="#projets">Voir mes projets</a>
+      </div>
+    </div>
+  </div>
+  <span class="scrollhint" aria-hidden="true"></span>
+</header>
+
+<div class="marq" aria-hidden="true">
+  <div class="track" id="track"></div>
+</div>
+
+<section id="profil" class="band">
+  <div class="wrap about">
+    <div class="rv">
+      <span class="kick">Profil</span>
+      <h2>Curieux, rigoureux et autonome</h2>
+      <p>Après un <strong>bac scientifique</strong>, j'ai suivi les deux premières années de licence Sciences pour l'Ingénieur à l'UPEC, puis j'ai choisi le parcours <strong>Électronique et Génie Informatique</strong> en troisième année.</p>
+      <p>Ce qui me motive : comprendre et programmer le matériel, du microcontrôleur au circuit numérique. Cette année, je programme un <strong>PIC18 en C</strong> et je décris des circuits en <strong>VHDL sur FPGA</strong>. En L1-L2, j'ai été <strong>1er de promotion en programmation pour l'ingénieur</strong>.</p>
+      <p>En parallèle de mes études, j'ai travaillé dans l'hôtellerie et la logistique. J'y ai appris la rigueur, le sens du service et le travail en équipe sous pression. J'aime aussi me former seul en ligne.</p>
+    </div>
+    <div class="facts rv" style="--d:.15s">
+      <dl>
+        <div><dt>Formation</dt><dd>L3 SPI, parcours EGI, UPEC (2026–2027)</dd></div>
+        <div><dt>Recherche</dt><dd>Stage de 8 semaines en électronique ou systèmes embarqués</dd></div>
+        <div><dt>Disponibilité</dt><dd>À partir d'avril 2027</dd></div>
+        <div><dt>Langues</dt><dd>Français, anglais (C1), espagnol</dd></div>
+        <div><dt>Localisation</dt><dd>Alfortville (94), Île-de-France</dd></div>
+        <div><dt>Loisirs</dt><dd>Natation, lecture, arts, e-commerce</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section id="projets" class="band" style="padding-top:0">
+  <div class="wrap">
+    <div class="rv"><span class="kick">Projets</span><h2>Ce que j'ai réalisé</h2>
+    <p class="lead">Du microcontrôleur au processeur RISC-V, en passant par l'automatisation avec l'IA.</p></div>
+    <div class="projects">
+      <article class="card rv tilt">
+        <div class="art" aria-hidden="true"><svg viewBox="0 0 600 230"><g id="scale"></g></svg></div>
+        <div class="cbody">
+          <span class="kind">VHDL · Architecture des processeurs</span>
+          <h3>Processeur RISC-V pipeliné</h3>
+          <p>Projet personnel réalisé avec l'aide de l'IA Claude : un processeur RISC-V 32 bits (RV32I) décrit en VHDL.</p>
+          <ul>
+            <li>Pipeline 5 étages : IF, ID, EX, MEM, WB</li>
+            <li>Gestion des aléas : forwarding, bulle après un load, flush</li>
+            <li>Simulation sous GHDL, résultats vérifiés par un modèle Python</li>
+          </ul>
+          <div class="chips"><span>VHDL</span><span>RISC-V</span><span>GHDL</span><span>Python</span></div>
+        </div>
+      </article>
+      <article class="card rv tilt" style="--d:.12s">
+        <div class="art" aria-hidden="true">
+          <svg viewBox="0 0 600 230">
+            <defs><linearGradient id="g3" gradientUnits="userSpaceOnUse" x1="120" x2="480" y1="0" y2="0"><stop offset="0" stop-color="#2ee6d6"/><stop offset="1" stop-color="#ff4fa3"/></linearGradient>
+            <radialGradient id="dot3"><stop offset="0" stop-color="#fff"/><stop offset=".4" stop-color="#ffc857"/><stop offset="1" stop-color="#ffc857" stop-opacity="0"/></radialGradient></defs>
+            <path id="flow" d="M120 115 H480" fill="none" stroke="url(#g3)" stroke-width="4" stroke-dasharray="10 8"/>
+            <circle r="14" fill="url(#dot3)"><animateMotion dur="3.5s" repeatCount="indefinite"><mpath href="#flow"/></animateMotion></circle>
+            <g font-family="Space Grotesk,sans-serif" font-weight="700" text-anchor="middle">
+              <rect x="45" y="88" width="150" height="54" rx="12" fill="#0d1118" stroke="#2ee6d6" stroke-width="2"/><text x="120" y="121" font-size="16" fill="#eef2f7">Commande</text>
+              <rect x="225" y="76" width="150" height="78" rx="14" fill="#0d1118" stroke="#4f7cff" stroke-width="2"/><text x="300" y="111" font-size="16" fill="#eef2f7">Agent IA</text><text x="300" y="134" font-size="13" font-weight="500" fill="#8f9aad">n8n + Claude</text>
+              <rect x="405" y="88" width="150" height="54" rx="12" fill="#0d1118" stroke="#ff4fa3" stroke-width="2"/><text x="480" y="121" font-size="16" fill="#eef2f7">Client</text>
+            </g>
+          </svg>
+        </div>
+        <div class="cbody">
+          <span class="kind">IA · Automatisation</span>
+          <h3>Agents IA pour e-commerçants</h3>
+          <p>Projet personnel : des agents de centre d'appels pour les e-commerçants qui vendent en paiement à la livraison (COD).</p>
+          <ul>
+            <li>Confirmation automatique des commandes</li>
+            <li>Réponses aux questions des clients</li>
+            <li>Workflows n8n et prompts écrits pour Claude</li>
+          </ul>
+          <div class="chips"><span>n8n</span><span>Claude</span><span>Prompts</span><span>Automatisation</span></div>
+        </div>
+      </article>
+      <article class="card rv tilt">
+        <div class="art" aria-hidden="true">
+          <svg viewBox="0 0 600 230">
+            <defs><linearGradient id="g4" x1="0" x2="1"><stop offset="0" stop-color="#2ee6d6"/><stop offset=".5" stop-color="#4f7cff"/><stop offset="1" stop-color="#ffc857"/></linearGradient></defs>
+            <g stroke="#8f9aad" stroke-width="4" stroke-linecap="round"><path d="M112 52V70M136 52V70M160 52V70M184 52V70M208 52V70M232 52V70M112 160V178M136 160V178M160 160V178M184 160V178M208 160V178M232 160V178"/></g>
+            <rect x="95" y="70" width="155" height="90" rx="8" fill="#0d1118" stroke="#4f7cff" stroke-width="2"/>
+            <circle cx="111" cy="86" r="4" fill="#4f7cff"/>
+            <text x="172" y="121" text-anchor="middle" font-family="Space Grotesk,sans-serif" font-size="17" font-weight="700" fill="#eef2f7">PIC18F8722</text>
+            <path d="M290 160V80H318V160H340V80H382V160H392V80H448V160H454V80H520V160H524V80H570" fill="none" stroke="url(#g4)" stroke-width="4" stroke-linejoin="round"/>
+            <text x="430" y="198" text-anchor="middle" font-family="Space Grotesk,sans-serif" font-size="14" font-weight="600" fill="#8f9aad">PWM</text>
+          </svg>
+        </div>
+        <div class="cbody">
+          <span class="kind">C embarqué · TP de L3</span>
+          <h3>Microcontrôleur PIC18 en C</h3>
+          <p>Programmation d'une carte PICDEM PIC18 Explorer avec MPLAB X et le compilateur XC8.</p>
+          <ul>
+            <li>Timers et interruptions, convertisseur analogique-numérique</li>
+            <li>PWM et liaison série UART à 115 200 bauds</li>
+            <li>Variateur de LED (potentiomètre, ADC, PWM), mesures à l'oscilloscope</li>
+          </ul>
+          <div class="chips"><span>C</span><span>MPLAB X</span><span>XC8</span><span>Oscilloscope</span></div>
+        </div>
+      </article>
+      <article class="card rv tilt" style="--d:.12s">
+        <div class="art" aria-hidden="true">
+          <svg viewBox="0 0 600 230">
+            <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#ffc857"/></marker></defs>
+            <g fill="none" stroke="#ffc857" stroke-width="2.5" marker-end="url(#ar)">
+              <path d="M195 128Q215 78 268 72"/><path d="M332 72Q385 78 405 128"/><path d="M398 168Q300 212 202 168"/>
+            </g>
+            <g font-family="Space Grotesk,sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#eef2f7">
+              <circle cx="170" cy="150" r="32" fill="#0d1118" stroke="#2ee6d6" stroke-width="2.5"/><text x="170" y="156">S0</text>
+              <circle cx="300" cy="72" r="32" fill="#0d1118" stroke="#4f7cff" stroke-width="2.5"/><text x="300" y="78">S1</text>
+              <circle cx="430" cy="150" r="32" fill="#0d1118" stroke="#ff4fa3" stroke-width="2.5"/><text x="430" y="156">S2</text>
+            </g>
+          </svg>
+        </div>
+        <div class="cbody">
+          <span class="kind">VHDL · FPGA · TP de L3</span>
+          <h3>Logique numérique sur Basys 2</h3>
+          <p>Description de circuits en VHDL sous Xilinx ISE, jusqu'au fichier .bit chargé sur la carte FPGA.</p>
+          <ul>
+            <li>Logique combinatoire et séquentielle</li>
+            <li>Compteurs, diviseurs de fréquence, registre à décalage</li>
+            <li>Machines à états de Moore et de Mealy</li>
+          </ul>
+          <div class="chips"><span>VHDL</span><span>FPGA</span><span>Xilinx ISE</span><span>Basys 2</span></div>
+        </div>
+      </article>
+      <article class="card rv tilt">
+        <div class="art" aria-hidden="true">
+          <svg viewBox="0 0 600 230">
+            <defs><linearGradient id="g5" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#4f7cff"/><stop offset="1" stop-color="#2ee6d6"/></linearGradient></defs>
+            <rect x="60" y="35" width="220" height="160" rx="10" fill="#111827" stroke="#273042"/>
+            <circle cx="170" cy="115" r="52" fill="#4f7cff" opacity=".5"/>
+            <circle cx="170" cy="115" r="52" fill="none" stroke="#ff4fa3" stroke-width="3" stroke-dasharray="7 6"/>
+            <g fill="url(#g5)"><rect x="330" y="165" width="14" height="30" rx="3"/><rect x="350" y="140" width="14" height="55" rx="3"/><rect x="370" y="115" width="14" height="80" rx="3"/><rect x="390" y="75" width="14" height="120" rx="3"/><rect x="410" y="45" width="14" height="150" rx="3"/><rect x="430" y="65" width="14" height="130" rx="3"/><rect x="450" y="100" width="14" height="95" rx="3"/><rect x="470" y="125" width="14" height="70" rx="3"/><rect x="490" y="105" width="14" height="90" rx="3"/><rect x="510" y="135" width="14" height="60" rx="3"/><rect x="530" y="155" width="14" height="40" rx="3"/><rect x="550" y="170" width="14" height="25" rx="3"/></g>
+          </svg>
+        </div>
+        <div class="cbody">
+          <span class="kind">Python · TP de L3</span>
+          <h3>Traitement d'images</h3>
+          <p>Analyse d'un jeu d'images dans un notebook Jupyter avec OpenCV, scikit-image et NumPy.</p>
+          <ul>
+            <li>Histogramme, égalisation, CLAHE, filtrage</li>
+            <li>Contours (Canny, Hough), segmentation, morphologie</li>
+            <li>Caractéristiques de forme et de texture (GLCM, LBP)</li>
+          </ul>
+          <div class="chips"><span>Python</span><span>OpenCV</span><span>scikit-image</span><span>Jupyter</span></div>
+        </div>
+      </article>
+      <article class="card rv tilt" style="--d:.12s">
+        <div class="art" aria-hidden="true">
+          <svg viewBox="0 0 600 230">
+            <defs><linearGradient id="g2" x1="0" x2="1"><stop offset="0" stop-color="#ffc857"/><stop offset=".5" stop-color="#ff4fa3"/><stop offset="1" stop-color="#4f7cff"/></linearGradient>
+            <radialGradient id="dot"><stop offset="0" stop-color="#fff"/><stop offset=".4" stop-color="#2ee6d6"/><stop offset="1" stop-color="#2ee6d6" stop-opacity="0"/></radialGradient></defs>
+            <path id="loop" d="M90 115 C90 40 510 40 510 115 C510 190 90 190 90 115Z" fill="none" stroke="url(#g2)" stroke-width="6" stroke-linecap="round" opacity=".9"/>
+            <g fill="#0d1118" stroke="#c9d2e8" stroke-width="3"><circle cx="90" cy="115" r="11"/><circle cx="300" cy="59" r="11"/><circle cx="510" cy="115" r="11"/><circle cx="300" cy="171" r="11"/></g>
+            <circle r="18" fill="url(#dot)"><animateMotion dur="5s" repeatCount="indefinite" rotate="auto"><mpath href="#loop"/></animateMotion></circle>
+          </svg>
+        </div>
+        <div class="cbody">
+          <span class="kind">Gestion de projet · Communication</span>
+          <h3>La Boucle, projet CEVEC</h3>
+          <p>Projet de cours : un dossier de financement fictif pour une semaine anti-gaspillage textile sur le campus, présenté seul à l'oral.</p>
+          <ul>
+            <li>Cadrage, organigramme des tâches et matrice RACI</li>
+            <li>Planning de Gantt et budget de 3 550 €</li>
+            <li>Analyse des risques et suivi d'avancement</li>
+          </ul>
+          <div class="chips"><span>Gestion de projet</span><span>RACI</span><span>Gantt</span><span>Oral</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="parcours" class="band" style="background:var(--bg2);border-block:1px solid var(--line)">
+  <div class="wrap">
+    <div class="rv"><span class="kick">Parcours</span><h2>Du scientifique à l'ingénieur</h2>
+    <p class="lead">Une progression vers l'électronique et les systèmes embarqués.</p></div>
+    <ol class="path" id="path">
+      <li class="rv"><small>Lycée</small><h3>Bac scientifique</h3><p>Bases solides en mathématiques et en physique.</p></li>
+      <li class="rv" style="--d:.15s"><small>UPEC</small><h3>L1 – L2 SPI</h3><p>Sciences pour l'Ingénieur, tronc commun scientifique et technique.</p></li>
+      <li class="rv" style="--d:.3s"><small>UPEC · 2026–2027</small><h3>L3 SPI, parcours EGI</h3><p>Électronique et Génie Informatique, avec un stage de fin de licence.</p></li>
+      <li class="rv goal" style="--d:.45s"><small>Avril 2027</small><h3>Stage de fin de licence</h3><p>8 semaines en électronique ou systèmes embarqués.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="experiences" class="band">
+  <div class="wrap">
+    <div class="rv"><span class="kick">Expériences</span><h2>Expériences professionnelles</h2>
+    <p class="lead">Des emplois en parallèle des études, qui m'ont donné les réflexes du monde de l'entreprise.</p></div>
+    <div class="exp">
+      <div class="job rv">
+        <h3>Réceptionniste</h3>
+        <p class="where">Hôtel à Lyon et Meliá Paris La Défense</p>
+        <ul>
+          <li>Accueil et prise en charge des clients</li>
+          <li>Gestion des demandes et résolution de problèmes</li>
+          <li>Communication professionnelle et travail en équipe</li>
+        </ul>
+      </div>
+      <div class="job rv" style="--d:.12s">
+        <h3>Agent logistique</h3>
+        <p class="where">E.Leclerc, Vitry-sur-Seine</p>
+        <ul>
+          <li>Réception, préparation et organisation des marchandises</li>
+          <li>Rigueur et respect des procédures</li>
+          <li>Travail en équipe, sous pression et dans les délais</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0" aria-labelledby="comp">
+  <div class="wrap">
+    <div class="rv"><span class="kick">Compétences</span><h2 id="comp">Ce que j'apporte</h2></div>
+    <div class="skills" style="margin-top:36px">
+      <div class="sk rv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#2ee6d6" stroke-width="1.8"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg></div><h3>Électronique et embarqué</h3><ul><li>C embarqué sur PIC18 : timers, ADC, PWM, UART</li><li>VHDL et FPGA (Xilinx ISE, Basys 2)</li><li>Mesure à l'oscilloscope</li></ul></div>
+      <div class="sk rv" style="--d:.12s"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#ff4fa3" stroke-width="1.8"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4M7 13l3-3 2 2 4-4"/></svg></div><h3>Logiciel et IA</h3><ul><li>Python (OpenCV, Tkinter), C++, MATLAB</li><li>Automatisation avec n8n et Claude</li><li>SolidWorks, Linux, Office</li></ul></div>
+      <div class="sk rv" style="--d:.24s"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#ffc857" stroke-width="1.8"><circle cx="9" cy="8" r="3.2"/><circle cx="17" cy="9" r="2.4"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M15 14.5c3 0 6 2 6 5.5"/></svg></div><h3>Savoir-être</h3><ul><li>Autonomie et sens des responsabilités</li><li>Rigueur et organisation</li><li>Relation client et travail en équipe</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="band" style="padding-top:0">
+  <div class="wrap">
+    <div class="cta rv">
+      <span class="kick">Contact</span>
+      <h2>Travaillons ensemble</h2>
+      <p>Je recherche un stage de 8 semaines en électronique ou systèmes embarqués, à partir d'avril 2027. Écrivez-moi pour échanger sur une offre ou recevoir mon CV.</p>
+      <div class="btns">
+        <a class="btn p" href="mailto:shrouimehdi@gmail.com?subject=Stage%20avril%202027">M'écrire un e-mail</a>
+        <a class="btn s" href="https://www.linkedin.com/in/mehdi-sahraoui" target="_blank" rel="noopener">Mon LinkedIn</a>
+      </div>
+      <p class="note">shrouimehdi@gmail.com</p>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap"><span>© 2026 Mehdi Sahraoui</span><span>Alfortville, Île-de-France</span></div></footer>
+
+<script>
+{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* marquee */
+const words=['Électronique','Systèmes embarqués','C embarqué','Microcontrôleurs PIC','VHDL / FPGA','RISC-V','Python','Automatisation IA','Gestion de projet'];
+const row=words.map(w=>`<span>${w}</span>`).join('');
+document.getElementById('track').innerHTML=row+row;
+
+/* nav */
+const nav=document.getElementById('nav');
+const onScroll=()=>nav.classList.toggle('solid',scrollY>40);
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+/* hero intro */
+const hero=document.querySelector('.hero');
+requestAnimationFrame(()=>requestAnimationFrame(()=>hero.classList.add('go')));
+
+/* rotating role */
+const rot=document.getElementById('rot');
+const roles=['électronique','systèmes embarqués','génie informatique'];
+if(!reduce){let ri=0,ci=roles[0].length,del=true;
+  const tick=()=>{const w=roles[ri];
+    if(del){ci--;rot.textContent=w.slice(0,ci);if(ci<=0){del=false;ri=(ri+1)%roles.length}setTimeout(tick,ci<=0?260:45)}
+    else{ci++;rot.textContent=roles[ri].slice(0,ci);if(ci>=roles[ri].length){del=true;setTimeout(tick,2200)}else setTimeout(tick,75)}};
+  setTimeout(tick,2600);}
+
+/* reveal */
+const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15,rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const path=document.getElementById('path');
+const io2=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){path.classList.add('in');path.style.setProperty('--p',1);io2.disconnect()}})},{threshold:.3});
+io2.observe(path);
+
+/* card tilt + glare */
+if(!reduce&&matchMedia('(hover:hover)').matches){
+  document.querySelectorAll('.tilt').forEach(c=>{
+    c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();const x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
+      c.style.setProperty('--mx',x*100+'%');c.style.setProperty('--my',y*100+'%');
+      c.style.setProperty('--ry',(x-.5)*7+'deg');c.style.setProperty('--rx',(.5-y)*7+'deg')});
+    c.addEventListener('pointerleave',()=>{c.style.setProperty('--rx','0deg');c.style.setProperty('--ry','0deg')});
+  });
+}
+
+/* project 1 art: 5-stage pipeline */
+const st=['IF','ID','EX','MEM','WB'],stc=['#2ee6d6','#4f7cff','#ff4fa3','#ffc857','#b9c2d0'];let h='';
+for(let r=0;r<5;r++)st.forEach((s,k)=>{const px=24+(r+k)*62,py=18+r*40;
+  h+=`<g style="${reduce?'':`opacity:0;animation:pin .5s ease-out ${((r+k)*.12).toFixed(2)}s forwards`}"><rect x="${px}" y="${py}" width="56" height="28" rx="6" fill="${stc[k]}" opacity=".92"/><text x="${px+28}" y="${py+19}" text-anchor="middle" font-family="Space Grotesk,sans-serif" font-size="13" font-weight="700" fill="#07090d">${s}</text></g>`;});
+document.getElementById('scale').innerHTML=h;
+
+/* hero canvas: chip die + signals on traces */
+const cv=document.getElementById('fx'),ctx=cv.getContext('2d');
+if(!ctx.roundRect)ctx.roundRect=function(x,y,w,h){this.rect(x,y,w,h)};
+let W=0,H=0,DPR=1,die=null,paths=[],pulses=[],mx=0,my=0,tx=0,ty=0;
+let seed=11;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+const cols=['#2ee6d6','#4f7cff','#ff4fa3','#ffc857'];
+function build(){
+  DPR=Math.min(devicePixelRatio||1,2);W=cv.clientWidth;H=cv.clientHeight;
+  cv.width=W*DPR;cv.height=H*DPR;ctx.setTransform(DPR,0,0,DPR,0,0);
+  const mob=W<900;
+  const s=mob?Math.min(W*.42,170):Math.min(W*.2,H*.34,250);
+  let cx=W*.75,cy=H*.5;
+  if(mob){const ds=document.querySelector('.diespace').getBoundingClientRect(),hr=cv.getBoundingClientRect();cx=W*.5;cy=ds.top-hr.top+ds.height/2;}
+  die={x:cx-s/2,y:cy-s/2,s,cx,cy};
+  seed=11;paths=[];const g=mob?14:20;const n=mob?34:56;
+  for(let i=0;i<n;i++){
+    const side=i%4;const t=.12+rnd()*.76;
+    let px,py,dx,dy;
+    if(side===0){px=die.x+t*s;py=die.y;dx=0;dy=-1}
+    else if(side===1){px=die.x+s;py=die.y+t*s;dx=1;dy=0}
+    else if(side===2){px=die.x+t*s;py=die.y+s;dx=0;dy=1}
+    else{px=die.x;py=die.y+t*s;dx=-1;dy=0}
+    const pts=[[px,py]];const segs=3+Math.floor(rnd()*4);
+    for(let k=0;k<segs;k++){
+      const len=g*(2+Math.floor(rnd()*(mob?6:9)));
+      px+=dx*len;py+=dy*len;pts.push([px,py]);
+      if(rnd()<.6){if(dx!==0){dy=rnd()<.5?-1:1;dx=0}else{dx=rnd()<.5?-1:1;dy=0}
+        const ox=px-cx,oy=py-cy;if(dx*ox<0)dx=-dx;if(dy*oy<0)dy=-dy;}
+    }
+    let L=0;for(let k=1;k<pts.length;k++)L+=Math.hypot(pts[k][0]-pts[k-1][0],pts[k][1]-pts[k-1][1]);
+    paths.push({pts,L,c:cols[i%4]});
+  }
+  pulses=paths.map((p,i)=>({p,d:rnd()*p.L,v:60+rnd()*110,wait:rnd()*3}));
+}
+function at(p,d){let a=0;for(let k=1;k<p.pts.length;k++){const [x0,y0]=p.pts[k-1],[x1,y1]=p.pts[k];const l=Math.hypot(x1-x0,y1-y0);if(a+l>=d){const f=(d-a)/l;return[x0+(x1-x0)*f,y0+(y1-y0)*f]}a+=l}return p.pts[p.pts.length-1]}
+function frame(t){
+  t/=1000;tx+=(mx-tx)*.05;ty+=(my-ty)*.05;
+  ctx.clearRect(0,0,W,H);
+  ctx.save();ctx.translate(tx*14,ty*14);
+  // glow behind die
+  const gr=ctx.createRadialGradient(die.cx,die.cy,0,die.cx,die.cy,die.s*1.9);
+  gr.addColorStop(0,'rgba(79,124,255,.28)');gr.addColorStop(.5,'rgba(255,79,163,.08)');gr.addColorStop(1,'rgba(7,9,13,0)');
+  ctx.fillStyle=gr;ctx.fillRect(0,0,W,H);
+  // traces
+  ctx.lineWidth=1.3;ctx.lineJoin='round';
+  paths.forEach(p=>{ctx.strokeStyle='rgba(160,175,205,.13)';ctx.beginPath();p.pts.forEach(([x,y],k)=>k?ctx.lineTo(x,y):ctx.moveTo(x,y));ctx.stroke();
+    const [ex,ey]=p.pts[p.pts.length-1];ctx.fillStyle='rgba(160,175,205,.25)';ctx.beginPath();ctx.arc(ex,ey,2.4,0,7);ctx.fill();});
+  // pulses
+  pulses.forEach(q=>{
+    if(q.wait>0){q.wait-=1/60;return}
+    q.d+=q.v/60;if(q.d>q.p.L+60){q.d=0;q.wait=.5+Math.random()*2.5}
+    const steps=14;ctx.lineCap='round';
+    for(let k=0;k<steps;k++){const d1=Math.max(0,q.d-k*5),d0=Math.max(0,q.d-(k+1)*5);if(d1<=0||d1>q.p.L)continue;
+      const a=at(q.p,d0),b=at(q.p,d1);ctx.strokeStyle=q.p.c;ctx.globalAlpha=(1-k/steps)*.9;ctx.lineWidth=2.4;ctx.beginPath();ctx.moveTo(a[0],a[1]);ctx.lineTo(b[0],b[1]);ctx.stroke();}
+    ctx.globalAlpha=1;
+    if(q.d<=q.p.L){const h=at(q.p,q.d);ctx.fillStyle='#fff';ctx.shadowColor=q.p.c;ctx.shadowBlur=12;ctx.beginPath();ctx.arc(h[0],h[1],2.2,0,7);ctx.fill();ctx.shadowBlur=0}
+  });
+  // die package
+  const {x,y,s}=die;const pad=s*.1;
+  ctx.fillStyle='#0b0f17';ctx.strokeStyle='rgba(255,255,255,.12)';ctx.lineWidth=1;
+  ctx.beginPath();ctx.roundRect(x-pad,y-pad,s+pad*2,s+pad*2,s*.08);ctx.fill();ctx.stroke();
+  // iridescent die
+  let fill;
+  if(ctx.createConicGradient){fill=ctx.createConicGradient(t*.35,die.cx,die.cy);
+    ['#2ee6d6','#4f7cff','#ff4fa3','#ffc857','#2ee6d6'].forEach((c,i)=>fill.addColorStop(i/4,c));}
+  else{fill=ctx.createLinearGradient(x,y,x+s,y+s);fill.addColorStop(0,'#2ee6d6');fill.addColorStop(.5,'#4f7cff');fill.addColorStop(1,'#ff4fa3');}
+  ctx.save();ctx.beginPath();ctx.roundRect(x,y,s,s,s*.04);ctx.clip();
+  ctx.fillStyle=fill;ctx.fillRect(x,y,s,s);
+  ctx.fillStyle='rgba(7,9,13,.55)';ctx.fillRect(x,y,s,s);
+  // cell grid
+  const n=10,gp=s*.012,c=(s-gp*(n+1))/n;
+  for(let i=0;i<n;i++)for(let j=0;j<n;j++){
+    const ph=Math.sin(t*1.6+i*.7+j*.45)*.5+.5;
+    ctx.fillStyle=`rgba(255,255,255,${.04+ph*.12})`;
+    ctx.fillRect(x+gp+i*(c+gp),y+gp+j*(c+gp),c,c);}
+  // sheen sweep
+  const sw=((t*.25)%1.6-.3)*s*2;
+  const sh=ctx.createLinearGradient(x+sw-s*.3,y,x+sw+s*.3,y+s);
+  sh.addColorStop(0,'rgba(255,255,255,0)');sh.addColorStop(.5,'rgba(255,255,255,.22)');sh.addColorStop(1,'rgba(255,255,255,0)');
+  ctx.fillStyle=sh;ctx.fillRect(x,y,s,s);
+  ctx.restore();
+  ctx.strokeStyle='rgba(255,255,255,.35)';ctx.lineWidth=1;ctx.beginPath();ctx.roundRect(x,y,s,s,s*.04);ctx.stroke();
+  ctx.restore();
+}
+let raf=0,running=true;
+const loop=t=>{frame(t);if(running)raf=requestAnimationFrame(loop)};
+const ro=new ResizeObserver(()=>{build();if(reduce)frame(0)});ro.observe(cv);
+build();
+if(reduce)frame(0);else raf=requestAnimationFrame(loop);
+const vis=new IntersectionObserver(es=>{es.forEach(e=>{if(reduce)return;if(e.isIntersecting&&!running){running=true;raf=requestAnimationFrame(loop)}else if(!e.isIntersecting){running=false;cancelAnimationFrame(raf)}})});
+vis.observe(cv);
+addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5},{passive:true});
+}
+</script>
+</body>
+</html>
